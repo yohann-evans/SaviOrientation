@@ -35,7 +35,7 @@ SaviOrientation remplace le formulaire froid par une **vraie conversation** : l'
 2. **La discussion** : l'assistant t'interroge sur tes goûts, tes points forts et tes ambitions.
 3. **Tes pistes** : il te propose des pistes justifiées (quelle paire garder, quelles études elle ouvre).
 
-Gratuit, sans inscription. Seul le prénom est demandé et rien n'est enregistré côté serveur : la conversation vit uniquement dans l'onglet du navigateur (`sessionStorage`) et disparaît à sa fermeture, ce qui compte sur les ordinateurs partagés du lycée.
+Gratuit, sans inscription. Seuls le prénom et les spécialités sont demandés ; les échanges sont transmis à Anthropic pour générer les réponses. Le backend n'enregistre pas les conversations : la conversation vit uniquement dans l'onglet du navigateur (`sessionStorage`) et disparaît à sa fermeture, ce qui compte sur les ordinateurs partagés du lycée.
 
 ## Ce qu'il est, et ce qu'il n'est pas
 
@@ -90,6 +90,9 @@ SaviOrientation/
 ├── requirements.txt    # flask, anthropic, python-dotenv, gunicorn
 ├── index.html          # Page d'accueil
 ├── chat.html           # Interface de chat
+├── mentions-legales/        # Page /mentions-legales
+├── confidentialite/         # Page /confidentialite
+├── conditions-utilisation/  # Page /conditions-utilisation
 ├── assets/             # style.css, chat.js, logo, favicon
 ├── images/             # Identité visuelle (logos, visuels, plaquettes)
 ├── context.txt         # Dossier de contexte complet du projet
