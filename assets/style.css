@@ -265,6 +265,8 @@ footer .legal-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .legal-summary { background: var(--yellow); border: 2.5px solid var(--navy); border-radius: var(--radius); padding: 20px 26px; }
 .legal-summary > strong { display: block; font-family: var(--font-title); font-size: 18px; margin-bottom: 6px; }
 .legal-summary ul, .legal-block ul { padding-left: 20px; display: grid; gap: 6px; }
+.legal-callout { margin-top: 20px; }
+.legal-block .legal-callout p { color: var(--navy); }
 .legal-toc { margin: 28px 0 36px; }
 .legal-toc ol { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
 .legal-toc a { display: inline-block; font-size: 13px; font-weight: 700; text-decoration: none; padding: 6px 12px; border-radius: 8px; border: 2px solid var(--navy); background: var(--white); }
